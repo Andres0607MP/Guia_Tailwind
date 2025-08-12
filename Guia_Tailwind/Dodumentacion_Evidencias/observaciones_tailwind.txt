@@ -1,0 +1,8 @@
+Observaciones sobre el uso de Tailwind CSS en Cup ó Coffee:
+
+1. Permite aplicar estilos sin escribir CSS personalizado, lo que acelera el desarrollo.
+2. No impone un diseño predeterminado, dejando libertad creativa.
+3. Facilita la responsividad con breakpoints (`sm:`, `md:`, `lg:`, etc.).
+4. El HTML contiene muchas clases, pero evita archivos CSS grandes.
+5. Personalizar colores y tipografía es sencillo mediante `tailwind.config.js`.
+6. Perfecto para un catálogo de productos y secciones responsivas como en Cup ó Coffee.

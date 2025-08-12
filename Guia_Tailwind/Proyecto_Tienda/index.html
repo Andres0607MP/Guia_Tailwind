@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cup ó Coffee</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#F5F1E9] font-sans">
+
+  <!-- Encabezado -->
+  <header class="bg-[#4B2E0E] text-[#F5F1E9] shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <div class="text-2xl font-bold tracking-wide select-none">Cup ó Coffee</div>
+      <nav class="hidden md:flex space-x-8 font-semibold">
+        <a href="#bienvenida" class="hover:text-[#D4AF37] transition">Inicio</a>
+        <a href="#catalogo" class="hover:text-[#D4AF37] transition">Productos</a>
+        <a href="#nosotros" class="hover:text-[#D4AF37] transition">Acerca de</a>
+        <a href="#contacto" class="hover:text-[#D4AF37] transition">Contacto</a>
+      </nav>
+      <!-- Botón hamburguesa para móvil -->
+      <button id="menu-btn" type="button" class="md:hidden focus:outline-none">
+        <div class="w-6 h-0.5 bg-[#F5F1E9] mb-1 rounded"></div>
+        <div class="w-6 h-0.5 bg-[#F5F1E9] mb-1 rounded"></div>
+        <div class="w-6 h-0.5 bg-[#F5F1E9] rounded"></div>
+      </button>
+    </div>
+    <!-- Menu móvil -->
+    <nav id="menu-mobile" class="hidden bg-[#4B2E0E] text-[#F5F1E9] px-6 pb-4 md:hidden">
+      <a href="#bienvenida" class="block py-2 border-b border-[#A97451] hover:text-[#D4AF37] transition">Inicio</a>
+      <a href="#catalogo" class="block py-2 border-b border-[#A97451] hover:text-[#D4AF37] transition">Productos</a>
+      <a href="#nosotros" class="block py-2 border-b border-[#A97451] hover:text-[#D4AF37] transition">Acerca de</a>
+      <a href="#contacto" class="block py-2 hover:text-[#D4AF37] transition">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Sección de bienvenida -->
+  <section id="bienvenida" class="container mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-8">
+    <div class="md:w-1/2 text-[#4B2E0E]">
+      <h2 class="text-4xl font-extrabold mb-4">Bienvenido a Cup ó Coffee</h2>
+      <p class="text-lg mb-6 leading-relaxed">
+        Disfruta el verdadero sabor del café artesanal, cultivado con pasión y cuidado para ti.
+      </p>
+      <button class="bg-[#D4AF37] text-[#4B2E0E] font-semibold px-6 py-3 rounded-lg shadow-md hover:scale-105 transition-transform">
+        Explora nuestros productos
+      </button>
+    </div>
+    <div class="md:w-1/2">
+      <img src="./img/logo.png" 
+           alt="Logo de Cup ó Coffee"
+           class="rounded-lg shadow-lg filter sepia hue-rotate-[15deg] saturate-[250%] brightness-85" />
+    </div>
+  </section>
+
+  <!-- Catálogo -->
+  <section id="catalogo" class="container mx-auto px-6 py-16">
+    <h3 class="text-3xl font-bold text-[#4B2E0E] mb-10 text-center">Nuestros Productos</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+      <!-- Espresso Clásico -->
+      <article class="bg-[#F5F1E9] rounded-lg shadow-lg p-6 flex flex-col items-center text-center hover:scale-105 transition-transform cursor-pointer">
+        <img src="./img/image2.png"
+             alt="Café Espresso Clásico"
+             class="w-32 h-32 object-cover rounded-full mb-4" />
+        <h4 class="text-[#4B2E0E] font-semibold text-xl mb-2">Espresso Clásico</h4>
+        <p class="text-[#A97451] mb-4">Café intenso y concentrado para los amantes del sabor fuerte.</p>
+        <span class="text-[#D4AF37] font-bold text-lg">$12.000 COP</span>
+      </article>
+
+      <!-- Capuchino Cremoso -->
+      <article class="bg-[#F5F1E9] rounded-lg shadow-lg p-6 flex flex-col items-center text-center hover:scale-105 transition-transform cursor-pointer">
+        <img src="./img/image3.png"
+             alt="Capuchino Cremoso"
+             class="w-32 h-32 object-cover rounded-full mb-4" />
+        <h4 class="text-[#4B2E0E] font-semibold text-xl mb-2">Capuchino Cremoso</h4>
+        <p class="text-[#A97451] mb-4">Suave mezcla con espuma de leche y un toque de cacao.</p>
+        <span class="text-[#D4AF37] font-bold text-lg">$15.000 COP</span>
+      </article>
+
+      <!-- Latte Vainilla -->
+      <article class="bg-[#F5F1E9] rounded-lg shadow-lg p-6 flex flex-col items-center text-center hover:scale-105 transition-transform cursor-pointer">
+        <img src="./img/image1.png"
+             alt="Latte de Vainilla"
+             class="w-32 h-32 object-cover rounded-full mb-4" />
+        <h4 class="text-[#4B2E0E] font-semibold text-xl mb-2">Latte Vainilla</h4>
+        <p class="text-[#A97451] mb-4">Café con leche vaporizada y esencia natural de vainilla.</p>
+        <span class="text-[#D4AF37] font-bold text-lg">$16.000 COP</span>
+      </article>
+
+      <!-- Cold Brew -->
+      <article class="bg-[#F5F1E9] rounded-lg shadow-lg p-6 flex flex-col items-center text-center hover:scale-105 transition-transform cursor-pointer">
+        <img src="./img/image4.png"
+             alt="Cold Brew refrescante"
+             class="w-32 h-32 object-cover rounded-full mb-4" />
+        <h4 class="text-[#4B2E0E] font-semibold text-xl mb-2">Cold Brew</h4>
+        <p class="text-[#A97451] mb-4">Infusión en frío de 12 horas para un sabor suave y refrescante.</p>
+        <span class="text-[#D4AF37] font-bold text-lg">$14.000 COP</span>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Acerca de -->
+  <section id="nosotros" class="bg-[#4B2E0E] text-[#F5F1E9] py-16 px-6">
+    <div class="container mx-auto max-w-4xl text-center">
+      <h3 class="text-3xl font-bold mb-6">Acerca de Cup ó Coffee</h3>
+      <p class="text-lg leading-relaxed">
+        En Cup ó Coffee, cultivamos cada grano con dedicación y respeto por la tradición artesanal...
+      </p>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="container mx-auto px-6 py-16">
+    <h3 class="text-3xl font-bold text-[#4B2E0E] mb-8 text-center">Contáctanos</h3>
+    <form class="max-w-2xl mx-auto bg-[#F5F1E9] p-8 rounded-lg shadow-lg">
+      <div class="mb-6">
+        <label for="nombre" class="block text-[#4B2E0E] font-semibold mb-2">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre"
+               class="w-full px-4 py-3 border border-[#4B2E0E] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#D4AF37] transition" />
+      </div>
+      <div class="mb-6">
+        <label for="email" class="block text-[#4B2E0E] font-semibold mb-2">Correo Electrónico</label>
+        <input type="email" id="email" name="email" required placeholder="tu@correo.com"
+               class="w-full px-4 py-3 border border-[#4B2E0E] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#D4AF37] transition" />
+      </div>
+      <div class="mb-6">
+        <label for="mensaje" class="block text-[#4B2E0E] font-semibold mb-2">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Escribe tu mensaje"
+                  class="w-full px-4 py-3 border border-[#4B2E0E] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#D4AF37] transition resize-none"></textarea>
+      </div>
+      <button type="submit"
+              class="bg-[#D4AF37] text-[#4B2E0E] font-semibold px-6 py-3 rounded-lg shadow-md hover:scale-105 transition-transform w-full">
+        Enviar
+      </button>
+    </form>
+  </section>
+
+  <!-- Pie -->
+  <footer class="bg-[#4B2E0E] text-[#F5F1E9] py-6 mt-12">
+    <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="text-sm">&copy; 2025 Cup ó Coffee. Todos los derechos reservados.</div>
+      <div class="text-sm text-white/80 select-none">Creado por Hugo Andrés Mancera Perez</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', () => {
+      document.getElementById('menu-mobile').classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>

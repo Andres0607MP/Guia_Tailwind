@@ -1,0 +1,12 @@
+Proyecto Cup ó Coffee
+
+[✔] Paleta de 4 colores personalizada aplicada en todo el sitio.
+[✔] Tipografía definida y coherente.
+[✔] Uso de tamaños y espaciados con clases de Tailwind.
+[✔] Diseño responsive (móvil, tablet y escritorio).
+[✔] Menú hamburguesa funcional.
+[✔] Catálogo con 4 productos diferentes.
+[✔] Animaciones y efectos hover en botones y tarjetas.
+[✔] HTML validado en W3C sin errores.
+[✔] Código limpio, comentado e indentado.
+[✔] Documentación incluida en carpeta Documentacion_Evidencias/.

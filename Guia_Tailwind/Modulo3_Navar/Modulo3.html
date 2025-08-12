@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menú Responsive Hamburguesa + Modo Oscuro</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class'
+    }
+  </script>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900">
+
+  <header class="bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 dark:from-gray-800 dark:via-gray-900 dark:to-black shadow-lg">
+    <nav class="container mx-auto px-4 py-4 flex items-center justify-between">
+      <h1 class="text-white text-2xl font-bold select-none">Modulo 3</h1>
+      
+      <div class="flex items-center gap-3">
+        <button id="dark-toggle" class="text-white text-xl focus:outline-none">Oscurito</button>
+
+        <button id="menu-btn" class="block md:hidden focus:outline-none">
+          <div class="w-8 h-1 bg-white mb-1 rounded"></div>
+          <div class="w-8 h-2 bg-white mb-1 rounded"></div>
+          <div class="w-8 h-1 bg-white rounded"></div>
+        </button>
+      </div>
+
+      <ul id="menu" class="hidden md:flex space-x-6 text-white font-semibold">
+        <li><a href="#" class="hover:underline">Inicio</a></li>
+        <li><a href="#" class="hover:underline">Servicios</a></li>
+        <li><a href="#" class="hover:underline">Nosotros</a></li>
+        <li><a href="#" class="hover:underline">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <ul id="menu-mobile" class="md:hidden hidden bg-gradient-to-r from-pink-400 via-purple-500 to-indigo-600 dark:from-gray-800 dark:via-gray-900 dark:to-black text-white font-semibold shadow-lg">
+      <li class="border-b border-white/30 px-6 py-3 hover:bg-white/20"><a href="#">Inicio</a></li>
+      <li class="border-b border-white/30 px-6 py-3 hover:bg-white/20"><a href="#">Servicios</a></li>
+      <li class="border-b border-white/30 px-6 py-3 hover:bg-white/20"><a href="#">Nosotros</a></li>
+      <li class="px-6 py-3 hover:bg-white/20"><a href="#">Contacto</a></li>
+    </ul>
+  </header>
+
+  <script src="./js/main.js"></script>
+
+</body>
+</html>
